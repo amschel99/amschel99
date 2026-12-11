@@ -1,6 +1,6 @@
 # Financial infra
 
-I build the foundational layers for a more open and accessible financial system.
+I've worked across DeFi and fintech, giving me a firsthand understanding of the underlying infrastructure and mechanics that power modern financial systems.
 
 ## Rift Finance
 Cross-region instant payment system connecting banks, fintechs and mobile money for seamless cross-border payments in Africa
