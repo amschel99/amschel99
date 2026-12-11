@@ -1,15 +1,9 @@
-# DeFi Architect
+# Financial infra
 
 I build the foundational layers for a more open and accessible financial system.
 
 ## Rift Finance
-**The borderless neobank for the on-chain era**
+Cross-region instant payment system connecting banks, fintechs and mobile money for seamless cross-border payments in Africa
 
-- Leveraging blockchain for global financial inclusion
-- Complete suite of products: savings, credit, and investment vehicles
-- Accessible to anyone with an internet connection
-- Breaking down economic borders worldwide
 
----
-
-*Building the infrastructure for a more open financial future*
+I occasionally write at https://50four.blog
